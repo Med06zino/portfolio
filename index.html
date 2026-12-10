@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfolio de Mouhamed NIANG, développeur junior full stack web et mobile basé à Dakar.">
+    <meta name="theme-color" content="#121214">
+    <title>Mouhamed Niang — Développeur Junior Full Stack Web &amp; Mobile</title>
+
+    <link rel="icon" href="./image/mindset.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+    <main>
+        <aside class="sidebar" data-sidebar>
+            <div class="sidebar-info">
+                <figure class="avatar-box reveal">
+                    <img src="./image/pp.jpg" alt="Portrait de Mouhamed NIANG" width="80">
+                </figure>
+
+                <div class="info-content reveal">
+                    <h1 class="name" title="Mouhamed NIANG">Mouhamed NIANG</h1>
+                    <p class="title">Développeur Junior Full Stack Web &amp; Mobile</p>
+                </div>
+
+                <button class="info-more-btn" type="button" data-sidebar-btn aria-expanded="false" aria-controls="sidebar-more">
+                    <span>INFO</span>
+                    <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
+                </button>
+            </div>
+
+            <div class="sidebar-info-more" id="sidebar-more">
+                <div class="separator"></div>
+
+                <ul class="contacts-list">
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+                        </div>
+                        <div class="contact-info">
+                            <p class="contact-title">Email</p>
+                            <a href="mailto:mn9792783@gmail.com" class="contact-link">niang.tech6@gmail.com</a>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="phone-portrait-outline" aria-hidden="true"></ion-icon>
+                        </div>
+                        <div class="contact-info">
+                            <p class="contact-title">Téléphone</p>
+                            <a href="tel:+221785234203" class="contact-link">+221 785234203</a>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="code-slash-outline" aria-hidden="true"></ion-icon>
+                        </div>
+                        <div class="contact-info">
+                            <p class="contact-title">Statut professionnel</p>
+                            <time>Développeur Junior Full Stack Web &amp; Mobile</time>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
+                        </div>
+                        <div class="contact-info">
+                            <p class="contact-title">Localisation</p>
+                            <address>Dakar, Sénégal</address>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="separator"></div>
+                <ul class="social-list" aria-label="Social media links">
+                    <li class="social-item">
+                        <a
+                            href="https://wa.me/221785234203"
+                            class="social-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Contact me on WhatsApp"
+                            title="WhatsApp"
+                        >
+                            <ion-icon name="logo-whatsapp" aria-hidden="true"></ion-icon>
+                        </a>
+                    </li>
+
+                    <li class="social-item">
+                        <a
+                            href="https://www.linkedin.com/in/mouhamed-niang-938219279/"
+                            class="social-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="View my LinkedIn profile"
+                            title="LinkedIn"
+                        >
+                            <ion-icon name="logo-linkedin" aria-hidden="true"></ion-icon>
+                        </a>
+                    </li>
+
+                    <li class="social-item">
+                        <a
+                            href="https://github.com/Med06zino"
+                            class="social-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="View my GitHub profile"
+                            title="GitHub"
+                        >
+                            <ion-icon name="logo-github" aria-hidden="true"></ion-icon>
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+        </aside>
+
+        <div class="main-content">
+            <nav class="navbar" aria-label="Navigation principale">
+                <ul class="navbar-list">
+                    <li class="navbar-item"><button class="navbar-link active" type="button" data-nav-link data-target="à propos" aria-current="page">À propos</button></li>
+                    <li class="navbar-item"><button class="navbar-link" type="button" data-nav-link data-target="parcours">Parcours</button></li>
+                    <li class="navbar-item"><button class="navbar-link" type="button" data-nav-link data-target="projets">Projets</button></li>
+                    <li class="navbar-item"><button class="navbar-link" type="button" data-nav-link data-target="notes dev">Notes Dev</button></li>
+                    <li class="navbar-item"><button class="navbar-link" type="button" data-nav-link data-target="contact">Contact</button></li>
+                </ul>
+            </nav>
+
+            <article class="about active" data-page="à propos">
+                <header class="reveal">
+                    <h2 class="h2 article-title">Profil</h2>
+                </header>
+
+                <section class="about-text reveal">
+                    <p>Développeur junior full stack web et mobile basé à Dakar. Titulaire d’une Licence en Informatique (LIDA) de l’UNCHK, actuellement en deuxième année à Bakeli School of Technology et fort d’un stage professionnel de trois mois chez Volkeno. Je conçois des interfaces claires et intuitives et développe des applications fiables avec React, React Native, TypeScript, Node.js, Express, Django, PostgreSQL, MongoDB, HTML, CSS et JavaScript.</p>
+                </section>
+
+                <section class="service reveal">
+                    <h3 class="h3 service-title">Mes activités actuelles</h3>
+
+                    <ul class="service-list">
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/4389jZkP/icon-design.png" alt="Icône design" width="40" loading="lazy">
+                            </div>
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Design &amp; UI/UX</h4>
+                                <p class="service-item-text">Conception d’interfaces modernes, claires et adaptées aux besoins des utilisateurs.</p>
+                            </div>
+                        </li>
+
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/ZqgqrqzG/icon-dev.png" alt="Icône développement" width="40" loading="lazy">
+                            </div>
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Développement web</h4>
+                                <p class="service-item-text">Création de sites web fonctionnels et maintenables avec JavaScript, TypeScript, React, Node.js et Express.</p>
+                            </div>
+                        </li>
+
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/xjLdzYxZ/icon-app.png" alt="Icône application mobile" width="40" loading="lazy">
+                            </div>
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Applications mobiles</h4>
+                                <p class="service-item-text">Développement d’applications mobiles avec React Native et d’interfaces adaptées à tous les écrans.</p>
+                            </div>
+                        </li>
+
+                        <!-- <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="./image/repairs.png" alt="Icône réparation" width="40" loading="lazy">
+                            </div>
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Réparation d’appareils électroniques</h4>
+                                <p class="service-item-text">Maintenance et réparation de téléphones et autres appareils électroniques, réalisées avec attention et professionnalisme.</p>
+                            </div>
+                        </li> -->
+                    </ul>
+                </section>
+
+                <section class="clients reveal">
+                    <h3 class="h3 clients-title">Mes Réalisations</h3>
+
+                    <ul class="clients-list has-scrollbar">
+                        <li class="clients-item">
+                            <a href="https://sunudemarche-web.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="./image/demarche.png" alt="Aperçu du projet SunuDemarche" loading="lazy"></a>
+                        </li>
+                        <li class="clients-item">
+                            <a href="https://sunugold.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="./image/gold.png" alt="Aperçu du projet SunuGold" loading="lazy"></a>
+                        </li>
+                        <li class="clients-item">
+                            <a href="https://ai-front-lilac.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="./image/support-ai.png" alt="Aperçu d'un portfolio" loading="lazy"></a>
+                        </li>
+                        <li class="clients-item">
+                            <a href="https://ahira-rahma-wb.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="./image/rahma.png" alt="Aperçu du projet Prana Food" loading="lazy"></a>
+                        </li>
+                        <li class="clients-item">
+                            <a href="https://mamykhaliqa.netlify.app/" target="_blank" rel="noopener noreferrer"><img src="./image/khaliqa.png" alt="Aperçu du projet AI Customer Support" loading="lazy"></a>
+                        </li>
+                        <li class="clients-item">
+                            <a href="https://defarjaay.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="./image/défar.png" alt="Aperçu du projet SunuGold" loading="lazy"></a>
+                        </li>
+                    </ul>
+                </section>
+            </article>
+
+            <article class="resume" data-page="parcours">
+                <header class="reveal">
+                    <h2 class="h2 article-title">Parcours</h2>
+                </header>
+
+                <section class="timeline reveal">
+                    <div class="title-wrapper">
+                        <div class="icon-box"><ion-icon name="book-outline" aria-hidden="true"></ion-icon></div>
+                        <h3 class="h3">Formation</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Licence en Informatique (LIDA) — Université Numérique Cheikh Hamidou Kane (UNCHK)</h4>
+                            <span>2022 - 2025</span>
+                            <p class="timeline-text">Formation en informatique et développement web et mobile : HTML, CSS, JavaScript, bases de données SQL et NoSQL, architectures logicielles et travail en équipe sur des projets.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Deuxième année à Bakeli School of Technology</h4>
+                            <span>En cours</span>
+                            <p class="timeline-text">Formation en cours : approfondissement du développement web et mobile et mise en pratique sur des projets personnels et professionnels.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Groupe Scolaire La Fraternité — Baccalauréat Série L2 (Sciences Sociales et Humaines)</h4>
+                            <span>2021</span>
+                            <p class="timeline-text">Obtention du baccalauréat série L2 en 2021. J’y ai acquis des notions en informatique et en raisonnement, ce qui m’a naturellement orienté vers le développement web et mobile.</p>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="timeline reveal">
+                    <div class="title-wrapper">
+                        <div class="icon-box"><ion-icon name="briefcase-outline" aria-hidden="true"></ion-icon></div>
+                        <h3 class="h3">Expérience</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Stage professionnel chez Volkeno</h4>
+                            <span>3 mois</span>
+                            <p class="timeline-text">Stage professionnel de trois mois chez Volkeno, en développement web et mobile.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Projets personnels et scolaires — Développement Web &amp; Design</h4>
+                            <span>2025 – Présent</span>
+                            <p class="timeline-text">Création de sites web et d’applications avec HTML, CSS, JavaScript, TypeScript, React, React Native, Node.js, Express et Django. Réalisation de projets concrets : e-commerce, services de réparation électronique et assistance client. Mise en pratique de la gestion de projet, du versioning (Git) et du travail collaboratif.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Web designer</h4>
+                            <span>Présent</span>
+                            <p class="timeline-text">Conception graphique : affiches, maquettes, logos et interfaces via Figma, retouches et créations graphiques sur Photoshop et Canvas.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Technicien en réparation d’appareils électroniques</h4>
+                            <span>2022 – Présent</span>
+                            <p class="timeline-text">Diagnostic et réparation de smartphones, tablettes et accessoires : écrans, batteries, ports de charge, optimisation système et réinitialisations. Accompagnement et conseils clients.</p>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="skill reveal">
+                    <h3 class="h3 skills-title">Compétences</h3>
+
+                    <ul class="skills-list content-card">
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Front-end — HTML, CSS, JavaScript, TypeScript, React</h5>
+                                <data value="85">Pratique</data>
+                            </div>
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="--progress: 85%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Mobile — React Native</h5>
+                                <data value="55">Notions</data>
+                            </div>
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="--progress: 55%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Back-end — Node.js, Express, Django</h5>
+                                <data value="70">Projet</data>
+                            </div>
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="--progress: 70%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Bases de données — PostgreSQL, MongoDB</h5>
+                                <data value="65">Projet</data>
+                            </div>
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="--progress: 65%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">UI/UX &amp; Figma</h5>
+                                <data value="70">Pratique</data>
+                            </div>
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="--progress: 70%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Git &amp; workflow</h5>
+                                <data value="55">Notions</data>
+                            </div>
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="--progress: 55%;"></div>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+            </article>
+
+            <article class="portfolio" data-page="projets">
+                <header class="reveal">
+                    <h2 class="h2 article-title">Projets</h2>
+                </header>
+
+                <section class="projects">
+                    <ul class="filter-list">
+                        <li class="filter-item"><button class="active" type="button" data-filter-btn aria-pressed="true">Tous</button></li>
+                        <li class="filter-item"><button type="button" data-filter-btn aria-pressed="false">Applications Web</button></li>
+                        <li class="filter-item"><button type="button" data-filter-btn aria-pressed="false">Applications Mobiles</button></li>
+                        <li class="filter-item"><button type="button" data-filter-btn aria-pressed="false">E-Commerce &amp; FinTech</button></li>
+                    </ul>
+
+                    <div class="filter-select-box">
+                        <button class="filter-select" type="button" data-select aria-expanded="false" aria-controls="select-list">
+                            <span class="select-value" data-select-value>Choisir une catégorie</span>
+                            <span class="select-icon">
+                                <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
+                            </span>
+                        </button>
+
+                        <ul class="select-list" id="select-list">
+                            <li class="select-item"><button type="button" data-select-item>Tous</button></li>
+                            <li class="select-item"><button type="button" data-select-item>Applications Web</button></li>
+                            <li class="select-item"><button type="button" data-select-item>Applications Mobiles</button></li>
+                            <li class="select-item"><button type="button" data-select-item>E-Commerce &amp; FinTech</button></li>
+                        </ul>
+                    </div>
+
+                    <ul class="project-list">
+                        <li class="project-item active reveal" data-filter-item data-category="applications web">
+                            <button class="project-link" type="button" data-project-trigger
+                                data-project-title="SunuDémarche"
+                                data-project-category="Applications Web"
+                                data-project-description="Projet de développement web."
+                                data-project-image="./image/demarche.png">
+                                <span class="project-img">
+                                    <span class="project-item-icon-box"><ion-icon name="eye-outline" aria-hidden="true"></ion-icon></span>
+                                    <img src="./image/demarche.png" alt="Aperçu du projet SunuDémarche" loading="lazy">
+                                </span>
+                                <span class="project-title">SunuDémarche</span>
+                                <span class="project-category">Applications Web</span>
+                                <span class="project-description">Projet de développement web.</span>
+                            </button>
+                            <a class="project-visit" href="https://sunudemarche-web.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visiter le projet SunuDémarche (nouvel onglet)">
+                                <span>Visiter le projet</span>
+                                <ion-icon name="open-outline" aria-hidden="true"></ion-icon>
+                            </a>
+                        </li>
+
+                        <li class="project-item active reveal" data-filter-item data-category="e-commerce & fintech">
+                            <button class="project-link" type="button" data-project-trigger
+                                data-project-title="SunuGold"
+                                data-project-category="E-Commerce &amp; FinTech"
+                                data-project-description="Projet e-commerce &amp; fintech."
+                                data-project-image="./image/gold.png"
+                                data-project-url="https://sunugold-1.netlify.app/">
+                                <span class="project-img">
+                                    <span class="project-item-icon-box"><ion-icon name="eye-outline" aria-hidden="true"></ion-icon></span>
+                                    <img src="./image/gold.png" alt="Aperçu du projet SunuGold" loading="lazy">
+                                </span>
+                                <span class="project-title">SunuGold</span>
+                                <span class="project-category">E-Commerce &amp; FinTech</span>
+                                <span class="project-description">Projet e-commerce &amp; fintech.</span>
+                            </button>
+                            <a class="project-visit" href="https://sunugold-1.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Visiter le projet SunuGold (nouvel onglet)">
+                                <span>Visiter le projet</span>
+                                <ion-icon name="open-outline" aria-hidden="true"></ion-icon>
+                            </a>
+                        </li>
+
+                        <li class="project-item active reveal" data-filter-item data-category="applications web">
+                            <button class="project-link" type="button" data-project-trigger
+                                data-project-title="AI Customer Support"
+                                data-project-category="Applications Web"
+                                data-project-description="Projet d’assistance client basé sur l’IA."
+                                data-project-image="./image/IA.png"
+                                data-project-url="https://ai-front-lilac.vercel.app/">
+                                <span class="project-img">
+                                    <span class="project-item-icon-box"><ion-icon name="eye-outline" aria-hidden="true"></ion-icon></span>
+                                    <img src="./image/support-ai.png" alt="Aperçu du projet AI Customer Support" loading="lazy">
+                                </span>
+                                <span class="project-title">AI Customer Support</span>
+                                <span class="project-category">Applications Web</span>
+                                <span class="project-description">Projet d’assistance client basé sur l’IA.</span>
+                            </button>
+                            <a class="project-visit" href="https://extraordinary-quokka-0cfaa9.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Visiter le projet AI Customer Support (nouvel onglet)">
+                                <span>Visiter le projet</span>
+                                <ion-icon name="open-outline" aria-hidden="true"></ion-icon>
+                            </a>
+                        </li>
+
+                        <li class="project-item active reveal" data-filter-item data-category="applications mobiles">
+                            <button class="project-link" type="button" data-project-trigger
+                                data-project-title="Dahira-Rahma"
+                                data-project-category="Applications Mobiles"
+                                data-project-description="Application mobile."
+                                data-project-image="./image/rahma.png"
+                                data-project-url="https://ahira-rahma-wb.vercel.app/">
+                                <span class="project-img">
+                                    <span class="project-item-icon-box"><ion-icon name="eye-outline" aria-hidden="true"></ion-icon></span>
+                                    <img src="./image/rahma.png" alt="Aperçu du projet Dahira-Rahma" loading="lazy">
+                                </span>
+                                <span class="project-title">Dahira-Rahma</span>
+                                <span class="project-category">Applications Web</span>
+                                <span class="project-description">Application web.</span>
+                            </button>
+                            <a class="project-visit" href="https://ahira-rahma-wb.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visiter le projet Dahira-Rahma (nouvel onglet)">
+                                <span>Visiter le projet</span>
+                                <ion-icon name="open-outline" aria-hidden="true"></ion-icon>
+                            </a>
+                        </li>
+
+                        <li class="project-item active reveal" data-filter-item data-category="e-commerce & fintech">
+                            <button class="project-link" type="button" data-project-trigger
+                                data-project-title="Mamy Khaliqa"
+                                data-project-category="E-Commerce &amp; FinTech"
+                                data-project-description="Projet e-commerce &amp; fintech."
+                                data-project-image="./image/khaliqa.png">
+                                <span class="project-img">
+                                    <span class="project-item-icon-box"><ion-icon name="eye-outline" aria-hidden="true"></ion-icon></span>
+                                    <img src="./image/khaliqa.png" alt="Aperçu du projet Mamy Khaliqa" loading="lazy">
+                                </span>
+                                <span class="project-title">Mamy Khaliqa</span>
+                                <span class="project-category">E-Commerce &amp; FinTech</span>
+                                <span class="project-description">Projet e-commerce &amp; fintech.</span>
+                            </button>
+                            <a class="project-visit" href="https://mamykhaliqa.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Visiter le projet Mamy Khaliqa (nouvel onglet)">
+                                <span>Visiter le projet</span>
+                                <ion-icon name="open-outline" aria-hidden="true"></ion-icon>
+                            </a>
+                        </li>
+
+                        <li class="project-item active reveal" data-filter-item data-category="applications web">
+                            <button class="project-link" type="button" data-project-trigger
+                                data-project-title="Defar Jaay"
+                                data-project-category="Applications Web"
+                                data-project-description="Projet de développement web."
+                                data-project-image="./image/opt.jpg">
+                                <span class="project-img">
+                                    <span class="project-item-icon-box"><ion-icon name="eye-outline" aria-hidden="true"></ion-icon></span>
+                                    <img src="./image/défar.png" alt="Aperçu du projet Defar Jaay" loading="lazy">
+                                </span>
+                                <span class="project-title">Defar Jaay</span>
+                                <span class="project-category">Applications Web</span>
+                                <span class="project-description">Projet de développement web.</span>
+                            </button>
+                            <a class="project-visit" href="https://defarjaay.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visiter le projet Defar Jaay (nouvel onglet)">
+                                <span>Visiter le projet</span>
+                                <ion-icon name="open-outline" aria-hidden="true"></ion-icon>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+            </article>
+
+            <article class="blog" data-page="notes dev">
+                <header class="reveal">
+                    <h2 class="h2 article-title">Notes Dev</h2>
+                </header>
+
+                <section class="blog-posts">
+                    <ul class="blog-posts-list">
+                        <li class="blog-post-item reveal">
+                            <a>
+                                <span class="blog-banner-box">
+                                    <img src="./image/firebase.png" alt="Mise en place Firebase Auth" loading="lazy">
+                                </span>
+                                <span class="blog-content">
+                                    <span class="blog-meta">
+                                        <span class="blog-category">Développement</span>
+                                        <span class="dot"></span>
+                                        <time datetime="2025-01-20">20 Jan 2025</time>
+                                    </span>
+                                    <span class="h3 blog-item-title">Mise en place de Firebase Auth</span>
+                                    <span class="blog-text">Intégration complète de l'authentification pour TechMindsetApp, avec login, signup et redirection sécurisée vers le dashboard.</span>
+                                </span>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item reveal">
+                            <a>
+                                <span class="blog-banner-box">
+                                    <img src="./image/JS.jpg" alt="Panier dynamique e-commerce" loading="lazy">
+                                </span>
+                                <span class="blog-content">
+                                    <span class="blog-meta">
+                                        <span class="blog-category">Développement</span>
+                                        <span class="dot"></span>
+                                        <time datetime="2025-01-05">05 Jan 2025</time>
+                                    </span>
+                                    <span class="h3 blog-item-title">Panier dynamique avec localStorage</span>
+                                    <span class="blog-text">Création d’un panier 100% interactif pour mon projet e-commerce avec sauvegarde automatique et gestion des quantités.</span>
+                                </span>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item reveal">
+                            <a>
+                                <span class="blog-banner-box">
+                                    <img src="./image/UXUI.png" alt="Refonte UI portfolio" loading="lazy">
+                                </span>
+                                <span class="blog-content">
+                                    <span class="blog-meta">
+                                        <span class="blog-category">Design</span>
+                                        <span class="dot"></span>
+                                        <time datetime="2024-12-10">10 Déc 2024</time>
+                                    </span>
+                                    <span class="h3 blog-item-title">Refonte UI de ma page Prana FOOD</span>
+                                    <span class="blog-text">Amélioration de la mise en page, des couleurs, de l’espacement et de la typographie pour un rendu plus moderne et professionnel.</span>
+                                </span>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item reveal">
+                            <a>
+                                <span class="blog-banner-box">
+                                    <img src="./image/react.jpg" alt="Découverte React" loading="lazy">
+                                </span>
+                                <span class="blog-content">
+                                    <span class="blog-meta">
+                                        <span class="blog-category">Développement</span>
+                                        <span class="dot"></span>
+                                        <time datetime="2024-11-18">18 Nov 2024</time>
+                                    </span>
+                                    <span class="h3 blog-item-title">Découverte de React</span>
+                                    <span class="blog-text">Apprentissage des hooks useState et useEffect, création de composants réutilisables pour mes projets React.</span>
+                                </span>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item reveal">
+                            <a>
+                                <span class="blog-banner-box">
+                                    <img src="./image/dribb.png" alt="Optimisation images" loading="lazy">
+                                </span>
+                                <span class="blog-content">
+                                    <span class="blog-meta">
+                                        <span class="blog-category">Performance</span>
+                                        <span class="dot"></span>
+                                        <time datetime="2024-10-25">25 Oct 2024</time>
+                                    </span>
+                                    <span class="h3 blog-item-title">Optimisation des images</span>
+                                    <span class="blog-text">Réduction du temps de chargement de ma landing page avec Dribbble et format WebP.</span>
+                                </span>
+                            </a>
+                        </li>
+
+                        <li class="blog-post-item reveal">
+                            <a>
+                                <span class="blog-banner-box">
+                                    <img src="./image/données.jpg" alt="Structuration base de données" loading="lazy">
+                                </span>
+                                <span class="blog-content">
+                                    <span class="blog-meta">
+                                        <span class="blog-category">Développement</span>
+                                        <span class="dot"></span>
+                                        <time datetime="2024-09-01">01 Sep 2024</time>
+                                    </span>
+                                    <span class="h3 blog-item-title">Structuration d’une base de données</span>
+                                    <span class="blog-text">Conception et optimisation d’une base de données pour le projet Food Delivery avec relations et sécurité.</span>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+            </article>
+
+            <article class="contact" data-page="contact">
+                <header class="reveal">
+                    <h2 class="h2 article-title">Contact</h2>
+                </header>
+
+                <section class="mapbox reveal" data-mapbox>
+                    <figure>
+                        <iframe title="Localisation à Dakar, Sénégal"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15686.179670041482!2d-17.3194!3d14.7866!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec10f19b6d81441%3A0x2b2c42c9e3ef9b7f!2sKeur%20Massar%2C%20S%C3%A9n%C3%A9gal!5e0!3m2!1sfr!2s!4v1711740000000"
+                            width="600" height="450" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </figure>
+                </section>
+
+                <section class="contact-form reveal">
+                    <h3 class="h3 form-title">Formulaire de contact</h3>
+
+                    <form action="#" class="form" data-form novalidate>
+                        <div class="input-wrapper">
+                            <input type="text" name="fullname" class="form-input" placeholder="Nom complet" autocomplete="name" required data-form-input>
+                            <input type="email" name="email" class="form-input" placeholder="Adresse e-mail" autocomplete="email" required data-form-input>
+                        </div>
+
+                        <textarea name="message" class="form-input" placeholder="Votre message" required data-form-input></textarea>
+                        <button class="form-btn" type="submit" disabled data-form-btn>
+                            <ion-icon name="paper-plane" aria-hidden="true"></ion-icon>
+                            <span>Envoyer le message</span>
+                        </button>
+                    </form>
+                </section>
+            </article>
+
+            <div class="modal-container" data-modal-container>
+                <div class="overlay" data-overlay></div>
+
+                <section class="testimonials-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" data-modal>
+                    <button class="modal-close-btn" type="button" data-modal-close-btn aria-label="Fermer la fenêtre">
+                        <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+                    </button>
+
+                    <div class="modal-img-wrapper">
+                        <figure class="modal-avatar-box">
+                            <img src="./image/IA.png" alt="Aperçu du projet" width="80" data-modal-img>
+                        </figure>
+                    </div>
+
+                    <div class="modal-content">
+                        <h3 class="h3 modal-title" id="modal-title" data-modal-title></h3>
+                        <p class="modal-category" data-modal-category></p>
+                        <div class="modal-text" data-modal-text></div>
+                        <a class="project-visit modal-visit" data-modal-visit target="_blank" rel="noopener noreferrer" hidden>
+                            <span>Visiter le projet</span>
+                            <ion-icon name="open-outline" aria-hidden="true"></ion-icon>
+                        </a>
+                    </div>
+                </section>
+            </div>
+
+            <div class="popup-overlay" id="popup" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+                <div class="popup-box">
+                    <h2 id="popup-title">Message envoyé avec succès</h2>
+                    <p>Merci pour votre message. Je vous répondrai dans les plus brefs délais.</p>
+                    <button class="popup-btn" type="button" id="closePopup">Fermer</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="./script.js" defer></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
