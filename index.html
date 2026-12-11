@@ -261,7 +261,7 @@
                         </li>
 
                         <li class="timeline-item">
-                            <h4 class="h4 timeline-item-title">Projets personnels et scolaires — Développement Web &amp; Design</h4>
+                            <h4 class="h4 timeline-item-title">Projets personnels et scolaires — Développement Web &amp; Mobile</h4>
                             <span>2025 – Présent</span>
                             <p class="timeline-text">Création de sites web et d’applications avec HTML, CSS, JavaScript, TypeScript, React, React Native, Node.js, Express et Django. Réalisation de projets concrets : e-commerce, services de réparation électronique et assistance client. Mise en pratique de la gestion de projet, du versioning (Git) et du travail collaboratif.</p>
                         </li>
@@ -286,11 +286,11 @@
                     <ul class="skills-list content-card">
                         <li class="skills-item">
                             <div class="title-wrapper">
-                                <h5 class="h5">Front-end — HTML, CSS, JavaScript, TypeScript, React</h5>
+                                <h5 class="h5">Front-end — HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS,</h5>
                                 <data value="85">Pratique</data>
                             </div>
                             <div class="skills-progress-bg">
-                                <div class="skills-progress-fill" style="--progress: 85%;"></div>
+                                <div class="skills-progress-fill" style="--progress: 90%;"></div>
                             </div>
                         </li>
 
@@ -300,7 +300,7 @@
                                 <data value="55">Notions</data>
                             </div>
                             <div class="skills-progress-bg">
-                                <div class="skills-progress-fill" style="--progress: 55%;"></div>
+                                <div class="skills-progress-fill" style="--progress: 60%;"></div>
                             </div>
                         </li>
 
@@ -330,7 +330,7 @@
                                 <data value="70">Pratique</data>
                             </div>
                             <div class="skills-progress-bg">
-                                <div class="skills-progress-fill" style="--progress: 70%;"></div>
+                                <div class="skills-progress-fill" style="--progress: 40%;"></div>
                             </div>
                         </li>
 
@@ -340,7 +340,7 @@
                                 <data value="55">Notions</data>
                             </div>
                             <div class="skills-progress-bg">
-                                <div class="skills-progress-fill" style="--progress: 55%;"></div>
+                                <div class="skills-progress-fill" style="--progress: 60%;"></div>
                             </div>
                         </li>
                     </ul>
@@ -631,7 +631,7 @@
                 <section class="contact-form reveal">
                     <h3 class="h3 form-title">Formulaire de contact</h3>
 
-                    <form action="#" class="form" data-form novalidate>
+                    <!-- <form action="#" class="form" data-form novalidate>
                         <div class="input-wrapper">
                             <input type="text" name="fullname" class="form-input" placeholder="Nom complet" autocomplete="name" required data-form-input>
                             <input type="email" name="email" class="form-input" placeholder="Adresse e-mail" autocomplete="email" required data-form-input>
@@ -642,7 +642,75 @@
                             <ion-icon name="paper-plane" aria-hidden="true"></ion-icon>
                             <span>Envoyer le message</span>
                         </button>
+                    </form> -->
+
+                    <form
+                        action="https://formspree.io/f/mvkrkbpe"
+                        method="POST"
+                        class="contact-form"
+                        data-contact-form
+                        novalidate
+                    >
+                        <div class="input-wrapper">
+                            <label for="fullname">Nom complet</label>
+                            <input
+                                type="text"
+                                id="fullname"
+                                name="name"
+                                class="form-input"
+                                placeholder="Votre nom complet"
+                                autocomplete="name"
+                                required
+                            />
+                        </div>
+
+                        <div class="input-wrapper">
+                            <label for="email">Adresse e-mail</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                class="form-input"
+                                placeholder="exemple@email.com"
+                                autocomplete="email"
+                                required
+                            />
+                        </div>
+
+                        <div class="input-wrapper">
+                            <label for="subject">Sujet</label>
+                            <input
+                                type="text"
+                                id="subject"
+                                name="subject"
+                                class="form-input"
+                                placeholder="Objet de votre message"
+                                required
+                            />
+                        </div>
+
+                        <div class="input-wrapper">
+                            <label for="message">Votre message</label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                class="form-input"
+                                rows="6"
+                                placeholder="Écrivez votre message ici..."
+                                required
+                            ></textarea>
+                        </div>
+
+                        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden />
+
+                        <button class="form-btn" type="submit" data-form-btn>
+                            <ion-icon name="paper-plane" aria-hidden="true"></ion-icon>
+                            <span data-form-btn-text>Envoyer le message</span>
+                        </button>
+
+                        <p class="form-status" data-form-status role="status" aria-live="polite"></p>
                     </form>
+
                 </section>
             </article>
 
@@ -656,7 +724,7 @@
 
                     <div class="modal-img-wrapper">
                         <figure class="modal-avatar-box">
-                            <img src="./image/IA.png" alt="Aperçu du projet" width="80" data-modal-img>
+                            <img src="./image/demarche.png" alt="Aperçu du projet" width="80" data-modal-img>
                         </figure>
                     </div>
 

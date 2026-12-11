@@ -1158,6 +1158,49 @@ textarea.form-input {
         cursor: not-allowed;
     }
 
+    .contact .contact-form form .input-wrapper {
+        grid-template-columns: 1fr;
+        row-gap: 8px;
+    }
+
+    .contact .contact-form form label {
+        color: var(--light-gray);
+        font-size: var(--fs6);
+        font-weight: var(--fw500);
+        line-height: 1.4;
+    }
+
+    .contact .contact-form form textarea.form-input { margin-bottom: 0; }
+
+    .contact .contact-form form .form-btn.is-loading { cursor: progress; }
+
+    .contact .contact-form form .form-btn.is-loading::after {
+        content: '';
+        width: 16px;
+        height: 16px;
+        border: 2px solid currentColor;
+        border-right-color: transparent;
+        border-radius: 50%;
+        animation: contactFormSpin .7s linear infinite;
+    }
+
+    .form-status {
+        margin-top: 15px;
+        font-size: var(--fs6);
+        font-weight: var(--fw500);
+        line-height: 1.5;
+    }
+
+    .form-status:empty { display: none; }
+
+    .form-status.is-success { color: hsl(145, 55%, 55%); }
+
+    .form-status.is-error { color: var(--bittersweet-shimmer); }
+
+    @keyframes contactFormSpin {
+        to { transform: rotate(1turn); }
+    }
+
 
 /*MEDIA QUERIES*/
 

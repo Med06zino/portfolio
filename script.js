@@ -200,6 +200,83 @@ popup?.addEventListener('click', (event) => {
     if (event.target === popup) closePopup();
 });
 
+const contactForm = $('[data-contact-form]');
+const contactStatus = $('[data-form-status]');
+const contactBtn = $('[data-form-btn]');
+const contactBtnText = $('[data-form-btn-text]');
+let contactSubmitting = false;
+
+function setContactStatus(message, type) {
+    if (!contactStatus) return;
+
+    contactStatus.textContent = message;
+    contactStatus.classList.remove('is-success', 'is-error');
+    if (type === 'success') contactStatus.classList.add('is-success');
+    if (type === 'error') contactStatus.classList.add('is-error');
+    contactStatus.setAttribute('aria-live', type === 'error' ? 'assertive' : 'polite');
+}
+
+contactForm?.addEventListener('input', () => {
+    if (!contactSubmitting && contactStatus?.textContent) setContactStatus('', '');
+});
+
+contactForm?.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (contactSubmitting) return;
+
+    if (!contactForm.checkValidity()) {
+        contactForm.reportValidity();
+        setContactStatus('Veuillez remplir correctement tous les champs obligatoires.', 'error');
+        return;
+    }
+
+    contactSubmitting = true;
+    contactBtn.disabled = true;
+    contactBtn.classList.add('is-loading');
+    contactBtn.setAttribute('aria-busy', 'true');
+    contactBtnText.textContent = 'Envoi en cours…';
+    setContactStatus('', '');
+
+    try {
+        const response = await fetch(contactForm.action, {
+            method: 'POST',
+            body: new FormData(contactForm),
+            headers: { Accept: 'application/json' }
+        });
+
+        if (!response.ok) {
+            let message = "L'envoi du message a échoué. Veuillez réessayer.";
+
+            try {
+                const data = await response.json();
+                if (Array.isArray(data.errors) && data.errors.length) {
+                    message = data.errors.map((error) => error.message).join(' ');
+                } else if (data.error) {
+                    message = data.error;
+                }
+            } catch {
+                // Keep the default message when the response is not JSON.
+            }
+
+            throw new Error(message);
+        }
+
+        contactForm.reset();
+        setContactStatus('Merci ! Votre message a bien été envoyé.', 'success');
+    } catch (error) {
+        setContactStatus(
+            error.message || "L'envoi du message a échoué. Vérifiez votre connexion puis réessayez.",
+            'error'
+        );
+    } finally {
+        contactSubmitting = false;
+        contactBtn.disabled = false;
+        contactBtn.classList.remove('is-loading');
+        contactBtn.removeAttribute('aria-busy');
+        contactBtnText.textContent = 'Envoyer le message';
+    }
+});
+
 const revealTargets = $$('.reveal');
 
 if (prefersReducedMotion || !('IntersectionObserver' in window)) {
